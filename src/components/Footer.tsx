@@ -1,11 +1,9 @@
 const Footer = () => (
   <footer className="border-t border-border py-12 px-4">
     <div className="container max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
-      <div className="flex items-center gap-2">
-        <div className="w-7 h-7 rounded-lg bg-primary flex items-center justify-center">
-          <span className="text-primary-foreground font-bold text-xs">O</span>
-        </div>
-        <span className="font-semibold text-sm">OPS COMPASS</span>
+      <div className="flex items-center gap-3">
+        <img src="/1879-logo.png" alt="Ops Compass Logo" className="h-12 w-auto object-contain" />
+        <span className="font-semibold text-sm">Ops Compass</span>
         <span className="text-muted-foreground text-sm ml-2">by UAC of Nigeria PLC</span>
       </div>
       <p className="text-xs text-muted-foreground">© {new Date().getFullYear()} OpsFlow AI Copilot. All rights reserved.</p>
